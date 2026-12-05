@@ -29,7 +29,7 @@ export const SITE = {
   url: 'https://richidev.cloud',
   role: 'Backend Developer · Sector Financiero & Cloud',
   tagline:
-    'Backend Developer con más de 2 años de experiencia en el sector financiero. Especializado en Java, SQL Server, Node.js, migraciones tecnológicas y despliegues en AWS y Docker.',
+    'Backend Developer con más de 3 años de experiencia en el sector financiero. Especializado en Java, SQL Server, Node.js, migraciones tecnológicas y despliegues en AWS y Docker.',
   quote:
     '“Dedicarse muchas veces a una misma cosa con frecuencia vence al talento y al arte.”',
   bio: 'Soy desarrollador Backend de Arequipa, Perú, egresado de Diseño y Desarrollo de Software en Tecsup. Tengo experiencia construyendo y migrando sistemas críticos para banca, seguros y sector público, colaborando con equipos internacionales y desplegando soluciones propias en infraestructura Linux/Docker.',
@@ -46,11 +46,11 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     role: 'Analista Programador Backend',
     company: 'Bantotal',
-    location: 'Arequipa, Perú (viajes a Uruguay y Lima)',
-    period: '2023 – 2025',
-    highlight: 'Sector Financiero · Equipos Internacionales',
+    location: 'Arequipa, Perú · 2 viajes a Uruguay y 1 a Lima',
+    period: '2023 – Actualidad',
+    highlight: 'Actual · Sector Financiero & Equipos Internacionales',
     summary:
-      'Desarrollo backend y evolución tecnológica en soluciones de core bancario para clientes del sector financiero, con colaboración en equipos internacionales y viajes de trabajo a Uruguay y Lima.',
+      'Desarrollo backend y evolución tecnológica en soluciones de core bancario para clientes del sector financiero, colaborando con equipos internacionales (incluyendo 2 viajes de trabajo a Uruguay y 1 a Lima).',
     bullets: [
       'Desarrollo y mantenimiento backend con Java 8, GeneXus 8, GeneXus X Evolution 13 y SQL Server.',
       'Despliegue, mantenimiento y procesos de migración tecnológica en entornos Java, Apache Tomcat y Node.js (Express).',
