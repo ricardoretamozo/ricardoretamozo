@@ -1,0 +1,130 @@
+---
+import { SITE } from '../data/site';
+---
+
+<section id="contacto" class="border-t border-slate-200/80 py-20 dark:border-slate-800/80">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+    <div
+      class="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm sm:p-12 dark:border-slate-800 dark:bg-slate-900/70"
+    >
+      <div class="text-center">
+        <p class="font-mono text-xs font-semibold uppercase tracking-widest text-sky-500">
+          Contacto
+        </p>
+        <h2 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+          ¿Construimos algo juntos?
+        </h2>
+        <p class="mx-auto mt-3 max-w-xl text-base text-slate-600 dark:text-slate-400">
+          Escríbeme directamente por correo o envíame un mensaje desde el formulario. Respondo lo
+          antes posible.
+        </p>
+      </div>
+
+      <!-- Quick email copy bar -->
+      <div
+        class="mx-auto mt-8 flex max-w-md flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 dark:border-slate-800 dark:bg-slate-950"
+      >
+        <a
+          href={`mailto:${SITE.email}`}
+          class="truncate font-mono text-sm font-medium text-slate-800 hover:text-sky-500 dark:text-slate-200"
+        >
+          {SITE.email}
+        </a>
+        <button
+          id="copy-email-btn"
+          type="button"
+          data-email={SITE.email}
+          class="inline-flex items-center gap-1.5 rounded-lg bg-sky-500/10 px-3 py-1.5 text-xs font-semibold text-sky-600 transition-colors hover:bg-sky-500/20 dark:text-sky-400"
+        >
+          <span id="copy-email-label">Copiar email</span>
+        </button>
+      </div>
+
+      <!-- Direct mailto form (works 100% static without backend) -->
+      <form id="contact-form" data-email={SITE.email} class="mx-auto mt-8 max-w-lg space-y-4">
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="name" class="block text-xs font-semibold text-slate-700 dark:text-slate-300">
+              Nombre
+            </label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              required
+              placeholder="Tu nombre"
+              class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+            />
+          </div>
+          <div>
+            <label for="subject" class="block text-xs font-semibold text-slate-700 dark:text-slate-300">
+              Asunto
+            </label>
+            <input
+              id="subject"
+              name="subject"
+              type="text"
+              required
+              placeholder="Proyecto / Colaboración"
+              class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="message" class="block text-xs font-semibold text-slate-700 dark:text-slate-300">
+            Mensaje
+          </label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            placeholder="Cuéntame sobre tu idea o proyecto..."
+            class="mt-1.5 w-full resize-none rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="w-full rounded-xl bg-sky-500 px-5 py-3 text-sm font-semibold text-white shadow-sm shadow-sky-500/25 transition-colors hover:bg-sky-600 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 dark:focus:ring-offset-slate-900"
+        >
+          Enviar mensaje por correo
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script is:inline>
+  const copyBtn = document.getElementById('copy-email-btn');
+  const copyLabel = document.getElementById('copy-email-label');
+
+  copyBtn?.addEventListener('click', async () => {
+    const email = copyBtn.getAttribute('data-email');
+    if (!email) return;
+    try {
+      await navigator.clipboard.writeText(email);
+      if (copyLabel) copyLabel.textContent = '¡Copiado!';
+      setTimeout(() => {
+        if (copyLabel) copyLabel.textContent = 'Copiar email';
+      }, 2000);
+    } catch {
+      window.location.href = `mailto:${email}`;
+    }
+  });
+
+  const form = document.getElementById('contact-form');
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const to = form.getAttribute('data-email') || '';
+    const data = new FormData(form);
+    const name = String(data.get('name') || '').trim();
+    const subject = String(data.get('subject') || '').trim();
+    const message = String(data.get('message') || '').trim();
+
+    const body = `Hola Ricardo,\n\nSoy ${name}.\n\n${message}`;
+    const mailto = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = mailto;
+  });
+</script>

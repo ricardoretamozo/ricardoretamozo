@@ -1,0 +1,47 @@
+---
+import { SITE } from '../data/site';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="mt-auto border-t border-slate-200/80 py-10 dark:border-slate-800/80">
+  <div
+    class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8"
+  >
+    <div class="flex items-center gap-3">
+      <img
+        src="/LogoRetamozo.png"
+        alt={`Logo ${SITE.name}`}
+        width="28"
+        height="28"
+        class="h-7 w-7 rounded-md object-contain"
+      />
+      <p class="text-sm text-slate-600 dark:text-slate-400">
+        © {year} <span class="font-medium text-slate-900 dark:text-white">{SITE.name}</span> ·{' '}
+        {SITE.domain}
+      </p>
+    </div>
+
+    <div class="flex items-center gap-5 text-sm font-medium text-slate-600 dark:text-slate-400">
+      <a
+        href={SITE.socials.github}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="transition-colors hover:text-sky-500"
+      >
+        GitHub
+      </a>
+      <a
+        href={SITE.socials.linkedin}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="transition-colors hover:text-sky-500"
+      >
+        LinkedIn
+      </a>
+      <a href={`mailto:${SITE.email}`} class="transition-colors hover:text-sky-500">
+        Email
+      </a>
+    </div>
+  </div>
+</footer>
