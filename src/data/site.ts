@@ -38,7 +38,7 @@ export const SITE = {
   availability: 'Disponible para proyectos y colaboraciones · Arequipa, Perú',
   socials: {
     github: 'https://github.com/ricardoretamozo',
-    linkedin: 'https://www.linkedin.com/in/ricardoretamozo/',
+    linkedin: 'https://www.linkedin.com/in/ricardo-retamozo/',
   },
 };
 
