@@ -158,6 +158,6 @@ export const PROJECTS: ProjectItem[] = [
     tech: ['Spring Boot', 'React', 'PostgreSQL', 'Java'],
     image: '/images/tarjeta4.jpg',
     status: 'Completado',
-    repoUrl: 'https://github.com/ricardoretamozo/FrontendServiceDesk',
+    isPrivate: true,
   },
 ];
