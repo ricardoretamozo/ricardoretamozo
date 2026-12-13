@@ -124,11 +124,12 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Revente — Backend API',
     subtitle: 'Marketplace de Entradas · 2026',
     description:
-      'API backend contenerizada para un marketplace secundario de entradas seguro y confiable, con autenticación JWT/Firebase y persistencia en PostgreSQL.',
-    tech: ['Java 17', 'Spring Boot', 'PostgreSQL', 'Docker', 'Firebase'],
+      'API backend contenerizada para un marketplace secundario de entradas, con login OTP + JWT, PostgreSQL y Flyway. Demo pública con Swagger, 27 tests (Testcontainers) y CI en GitHub Actions.',
+    tech: ['Java 17', 'Spring Boot', 'PostgreSQL', 'Docker', 'GitHub Actions'],
     image: '/images/tarjeta2.jpg',
     status: 'Completado',
     repoUrl: 'https://github.com/ricardoretamozo/Revente',
+    liveUrl: 'https://revente.richidev.cloud',
   },
   {
     title: 'Sistema de Asistencia Bethel',
