@@ -1,68 +1,29 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Hola, soy Ricardo Retamozo 👋
 
-## Available Scripts
+Backend Developer de Arequipa, Perú, con más de 3 años de experiencia en el sector financiero. Trabajo sobre todo con **Java y Spring Boot**, y también con **Node.js, React** y despliegues con **Docker** en Linux.
 
-In the project directory, you can run:
+*Backend developer from Peru · Java, Spring Boot, Node.js, Docker.*
 
-### `npm start`
+🌐 **Portafolio:** [richidev.cloud](https://richidev.cloud) · 💼 [LinkedIn](https://www.linkedin.com/in/ricardo-retamozo/)
 
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### Proyectos destacados
 
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
+| Proyecto | Qué es | Stack | Demo |
+| --- | --- | --- | --- |
+| [Revente](https://github.com/ricardoretamozo/Revente) | API de un marketplace de entradas: login OTP + JWT, Flyway, tests con Testcontainers y CI | Java 17, Spring Boot, PostgreSQL, Docker | [revente.richidev.cloud](https://revente.richidev.cloud) |
+| [Sistema de Asistencia Bethel](https://github.com/ricardoretamozo/SistemaAsistenciaBethel) | Registro y control de asistencia en tiempo real, ligero y fácil de desplegar | Node.js, Express, SQLite | [asistencia.richidev.cloud](https://asistencia.richidev.cloud) |
+| Tienda *(repo privado)* | Punto de venta e inventario en uso en una bodega: ventas por kg, Yape/Plin, reportes | React, Express, PostgreSQL, Docker | [tienda.richidev.cloud](https://tienda.richidev.cloud) |
 
-### `npm test`
+### Stack
 
-Launches the test runner in the interactive watch mode.<br />
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
-
-### Analyzing the Bundle Size
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
-
-### Making a Progressive Web App
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
-
-### Advanced Configuration
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
-
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `npm run build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+📫 Escríbeme a ricardo.retamozo.garay@gmail.com
