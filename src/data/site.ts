@@ -143,6 +143,17 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: 'https://asistencia.richidev.cloud',
   },
   {
+    title: 'Tienda — Punto de Venta',
+    subtitle: 'POS e Inventario · 2025',
+    description:
+      'Sistema de punto de venta e inventario en uso en una bodega familiar: ventas por unidad o por kg, pagos con Yape y Plin, anulaciones con historial, reportes y alertas de stock bajo. Desplegado con Docker.',
+    tech: ['React', 'Express', 'PostgreSQL', 'Tailwind CSS', 'Docker'],
+    image: '/images/proyectos/tienda.webp',
+    status: 'Producción',
+    isPrivate: true,
+    liveUrl: 'https://tienda.richidev.cloud',
+  },
+  {
     title: 'ATrueque',
     subtitle: 'Marketplace Sostenible · 2024',
     description:
