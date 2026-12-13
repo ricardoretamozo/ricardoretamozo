@@ -140,6 +140,7 @@ export const PROJECTS: ProjectItem[] = [
     image: '/images/tarjeta1.jpg',
     status: 'Producción',
     repoUrl: 'https://github.com/ricardoretamozo/SistemaAsistenciaBethel',
+    liveUrl: 'https://asistencia.richidev.cloud',
   },
   {
     title: 'ATrueque',
