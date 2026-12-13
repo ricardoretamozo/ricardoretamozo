@@ -126,7 +126,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'API backend contenerizada para un marketplace secundario de entradas, con login OTP + JWT, PostgreSQL y Flyway. Demo pública con Swagger, 27 tests (Testcontainers) y CI en GitHub Actions.',
     tech: ['Java 17', 'Spring Boot', 'PostgreSQL', 'Docker', 'GitHub Actions'],
-    image: '/images/tarjeta2.jpg',
+    image: '/images/proyectos/revente.webp',
     status: 'Completado',
     repoUrl: 'https://github.com/ricardoretamozo/Revente',
     liveUrl: 'https://revente.richidev.cloud',
@@ -137,7 +137,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Sistema web ligero y rápido para el registro y control de asistencia en tiempo real, diseñado para despliegues simples y bajo consumo de recursos.',
     tech: ['Node.js', 'Express', 'SQLite', 'JavaScript'],
-    image: '/images/tarjeta1.jpg',
+    image: '/images/proyectos/bethel.webp',
     status: 'Producción',
     repoUrl: 'https://github.com/ricardoretamozo/SistemaAsistenciaBethel',
     liveUrl: 'https://asistencia.richidev.cloud',
@@ -148,7 +148,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Backend de plataforma marketplace enfocada en el intercambio de artículos usados y economía circular, construido en Go y contenerizado con Docker.',
     tech: ['Go', 'Docker', 'REST API'],
-    image: '/images/tarjeta3.jpg',
+    image: '/images/proyectos/atrueque.webp',
     status: 'Completado',
     isPrivate: true,
   },
@@ -158,7 +158,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'Sistema web para registro, asignación y seguimiento de tickets e incidencias técnicas en distintas sedes del Poder Judicial de Arequipa.',
     tech: ['Spring Boot', 'React', 'PostgreSQL', 'Java'],
-    image: '/images/tarjeta4.jpg',
+    image: '/images/proyectos/servicedesk.webp',
     status: 'Completado',
     isPrivate: true,
   },
