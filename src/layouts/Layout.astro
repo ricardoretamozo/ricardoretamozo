@@ -14,6 +14,18 @@ const {
 
 const canonicalURL = new URL(Astro.url.pathname, SITE.url);
 const ogImageURL = new URL('/LogoRetamozo.png', SITE.url);
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: SITE.name,
+  alternateName: SITE.fullName,
+  url: SITE.url,
+  image: new URL('/perfil.png', SITE.url).href,
+  jobTitle: 'Backend Developer',
+  address: { '@type': 'PostalAddress', addressLocality: 'Arequipa', addressCountry: 'PE' },
+  sameAs: [SITE.socials.github, SITE.socials.linkedin],
+};
 ---
 
 <!doctype html>
@@ -37,6 +49,10 @@ const ogImageURL = new URL('/LogoRetamozo.png', SITE.url);
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImageURL} />
     <meta property="og:locale" content="es_PE" />
+    <meta property="og:site_name" content={SITE.name} />
+
+    <!-- Datos estructurados para Google -->
+    <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
