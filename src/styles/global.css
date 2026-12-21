@@ -12,3 +12,29 @@
     @apply bg-slate-50 text-slate-900 antialiased selection:bg-sky-500/20 selection:text-sky-600 dark:bg-slate-950 dark:text-slate-100 dark:selection:text-sky-300;
   }
 }
+
+/* Estilos simples para el contenido de los posts del blog */
+.post {
+  @apply space-y-4 leading-relaxed text-slate-700 dark:text-slate-300;
+}
+.post h2 {
+  @apply pt-4 text-xl font-semibold text-slate-900 dark:text-white;
+}
+.post a {
+  @apply text-sky-600 underline dark:text-sky-400;
+}
+.post ul {
+  @apply list-disc space-y-1 pl-6;
+}
+.post ol {
+  @apply list-decimal space-y-1 pl-6;
+}
+.post code {
+  @apply rounded bg-slate-200 px-1 py-0.5 font-mono text-sm dark:bg-slate-800;
+}
+.post pre {
+  @apply overflow-x-auto rounded-xl p-4 text-sm;
+}
+.post pre code {
+  @apply bg-transparent p-0;
+}
