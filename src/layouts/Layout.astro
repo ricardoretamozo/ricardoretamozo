@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE } from '../data/site';
+import { SITE, STACK_GROUPS } from '../data/site';
 
 interface Props {
   title?: string;
@@ -9,11 +9,12 @@ interface Props {
 
 const {
   title = `${SITE.name} | ${SITE.role}`,
-  description = SITE.tagline,
+  description = SITE.description,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, SITE.url);
-const ogImageURL = new URL('/LogoRetamozo.png', SITE.url);
+const ogImageURL = new URL('/og.png', SITE.url);
+const ogImageAlt = `${SITE.name}, ${SITE.role}`;
 
 const personSchema = {
   '@context': 'https://schema.org',
@@ -22,7 +23,11 @@ const personSchema = {
   alternateName: SITE.fullName,
   url: SITE.url,
   image: new URL('/perfil.png', SITE.url).href,
-  jobTitle: 'Backend Developer',
+  jobTitle: SITE.jobTitle,
+  description: SITE.profile,
+  email: `mailto:${SITE.email}`,
+  knowsAbout: STACK_GROUPS.flatMap((group) => group.items),
+  alumniOf: { '@type': 'EducationalOrganization', name: 'Tecsup Arequipa' },
   address: { '@type': 'PostalAddress', addressLocality: 'Arequipa', addressCountry: 'PE' },
   sameAs: [SITE.socials.github, SITE.socials.linkedin],
 };
@@ -48,6 +53,10 @@ const personSchema = {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImageURL} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
     <meta property="og:locale" content="es_PE" />
     <meta property="og:site_name" content={SITE.name} />
 
@@ -59,6 +68,7 @@ const personSchema = {
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageURL} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -77,6 +87,12 @@ const personSchema = {
     </script>
   </head>
   <body class="min-h-screen flex flex-col">
+    <a
+      href="#contenido"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-slate-900"
+    >
+      Saltar al contenido
+    </a>
     <slot />
   </body>
 </html>

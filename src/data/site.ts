@@ -1,12 +1,20 @@
 export interface ExperienceItem {
   role: string;
   company: string;
-  location: string;
   period: string;
-  highlight?: string;
-  summary: string;
   bullets: string[];
   tech: string[];
+}
+
+export interface StackGroup {
+  category: string;
+  items: string[];
+}
+
+export interface EducationItem {
+  badge: string;
+  title: string;
+  description: string;
 }
 
 export interface ProjectItem {
@@ -15,6 +23,7 @@ export interface ProjectItem {
   description: string;
   tech: string[];
   image: string;
+  imageAlt: string;
   status: 'Producción' | 'Completado' | 'En desarrollo';
   repoUrl?: string;
   liveUrl?: string;
@@ -27,15 +36,16 @@ export const SITE = {
   handle: 'richidev',
   domain: 'richidev.cloud',
   url: 'https://richidev.cloud',
-  role: 'Backend Developer · Sector Financiero & Cloud',
-  tagline:
-    'Backend Developer con más de 3 años de experiencia en el sector financiero. Especializado en Java, SQL Server, Node.js, migraciones tecnológicas y despliegues en AWS y Docker.',
-  quote:
-    '“Dedicarse muchas veces a una misma cosa con frecuencia vence al talento y al arte.”',
-  bio: 'Soy desarrollador Backend de Arequipa, Perú, egresado de Diseño y Desarrollo de Software en Tecsup. Tengo experiencia construyendo y migrando sistemas críticos para banca, seguros y sector público, colaborando con equipos internacionales y desplegando soluciones propias en infraestructura Linux/Docker.',
+  jobTitle: 'Backend Developer',
+  role: 'Backend Developer · Node.js y GeneXus · Banca digital',
+  profile:
+    'Backend Developer con más de 3 años de experiencia en el sector financiero. Desarrollo APIs y procesos batch con Node.js y MongoDB, y mantengo sistemas bancarios en GeneXus. También construyo backends con Java y Spring Boot.',
+  description:
+    'Backend Developer con más de 3 años de experiencia en el sector financiero: APIs y procesos batch con Node.js y MongoDB, y sistemas bancarios en GeneXus.',
+  bio: 'Soy desarrollador backend de Arequipa, Perú, egresado de Diseño y Desarrollo de Software en Tecsup y estudiante de Ingeniería de Sistemas en UPC. He trabajado en banca, seguros y sector público.',
   email: 'ricardo.retamozo.garay@gmail.com',
-  location: 'Arequipa, Perú',
-  availability: 'Disponible para proyectos y colaboraciones · Arequipa, Perú',
+  location: 'Arequipa, Perú / Remoto',
+  cv: '/CV-Ricardo-Retamozo.pdf',
   socials: {
     github: 'https://github.com/ricardoretamozo',
     linkedin: 'https://www.linkedin.com/in/ricardo-retamozo/',
@@ -44,92 +54,104 @@ export const SITE = {
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
-    role: 'Analista Programador Backend',
+    role: 'Backend Developer',
     company: 'Bantotal',
-    location: 'Arequipa, Perú · 2 viajes a Uruguay y 1 a Lima',
     period: '2023 – Actualidad',
-    highlight: 'Actual · Sector Financiero & Equipos Internacionales',
-    summary:
-      'Desarrollo backend y evolución tecnológica en soluciones de core bancario para clientes del sector financiero, colaborando con equipos internacionales (incluyendo 2 viajes de trabajo a Uruguay y 1 a Lima).',
     bullets: [
-      'Desarrollo y mantenimiento backend con Java 8, GeneXus 8, GeneXus X Evolution 13 y SQL Server.',
-      'Despliegue, mantenimiento y procesos de migración tecnológica en entornos Java, Apache Tomcat y Node.js (Express).',
-      'Exposición a entornos AS/400 y prácticas de ethical hacking y seguridad aplicadas a la banca.',
+      'Implementé APIs bancarias y procesos batch con Node.js y MongoDB, integrados al core mediante BTServices.',
+      'Mantuve servicios de banca digital en GeneXus para personas, usuarios y productos financieros.',
+      'Participé en la convivencia y migración entre dos versiones de una plataforma bancaria.',
+      'Analicé incidencias de persistencia, sesiones y tokens en servicios sobre Tomcat.',
+      'Brindé soporte presencial a equipos y clientes en Uruguay.',
     ],
-    tech: ['Java 8', 'GeneXus 8 / X Evo 13', 'SQL Server', 'Tomcat', 'Node.js', 'AS/400', 'Ethical Hacking'],
+    tech: ['Node.js', 'MongoDB', 'GeneXus', 'Tomcat'],
   },
   {
     role: 'Practicante de Soluciones de Tecnología',
-    company: 'Consejeros y Corredores de Seguros S.A.',
-    location: 'Arequipa, Perú',
+    company: 'Consejeros y Corredores de Seguros',
     period: '2022 – 2023',
-    highlight: 'Migración Tecnológica · Seguros',
-    summary:
-      'Participación clave en la migración de un sistema legacy de escritorio en C# hacia una plataforma web moderna en capas.',
     bullets: [
-      'Migración a .NET Core 6, Angular 13 y SQL Server 2016 con arquitectura en capas escalable y mantenible.',
-      'Implementación de tareas en segundo plano con Hangfire, adaptación de procedimientos almacenados y generación de reportes en Excel y Word.',
-      'Incorporación de controles de seguridad, trazabilidad y entregas ágiles con buenas prácticas en Git.',
+      'Participé en la migración de un sistema de escritorio en C# a una plataforma web con .NET Core 6, Angular 13 y SQL Server.',
     ],
-    tech: ['.NET Core 6', 'C#', 'Angular 13', 'SQL Server', 'Hangfire', 'Git'],
+    tech: ['C#', '.NET Core 6', 'Angular 13', 'SQL Server'],
   },
   {
-    role: 'Practicante de Desarrollo de Sistema Web',
+    role: 'Practicante de Desarrollo Web',
     company: 'Poder Judicial de Arequipa',
-    location: 'Arequipa, Perú',
     period: '2022',
-    highlight: 'Sector Público · Mesa de Ayuda',
-    summary:
-      'Desarrollo de un sistema web de gestión de soporte técnico (ServiceDesk) para distintas sedes del Poder Judicial.',
     bullets: [
-      'Diseño de base de datos relacional en PostgreSQL y lógica de negocio en Spring Boot bajo patrón MVC.',
-      'Construcción de la interfaz de usuario en React trabajando con metodologías ágiles.',
+      'Desarrollé un sistema de tickets de soporte con Java, Spring Boot, React y PostgreSQL.',
     ],
-    tech: ['Spring Boot', 'Java', 'React', 'PostgreSQL', 'MVC'],
+    tech: ['Java', 'Spring Boot', 'React', 'PostgreSQL'],
   },
 ];
 
-export const STACK_GROUPS = [
+export const STACK_GROUPS: StackGroup[] = [
   {
-    category: 'Backend & Lenguajes',
-    items: ['Java', 'Spring Boot', 'Node.js (Express)', 'C# / .NET Core', 'Python / Django', 'Go', 'TypeScript'],
+    category: 'Backend',
+    items: ['Node.js', 'Express', 'GeneXus', 'Java', 'Spring Boot', 'APIs REST'],
   },
   {
-    category: 'Bases de Datos & Plataformas',
-    items: ['SQL Server', 'PostgreSQL', 'MySQL / MariaDB', 'MongoDB', 'SQLite', 'GeneXus 8 / X Evo 13', 'AS/400'],
+    category: 'Bases de datos',
+    items: ['MongoDB', 'SQL Server', 'PostgreSQL'],
   },
   {
-    category: 'Cloud, DevOps & Frontend',
-    items: ['AWS (Lambda, Kinesis, S3, EC2)', 'Docker', 'Linux', 'Tomcat', 'Dokploy / Traefik', 'Angular', 'React', 'Astro'],
+    category: 'Herramientas',
+    items: ['Docker', 'Linux', 'Tomcat', 'Git', 'GitHub Actions'],
+  },
+  {
+    category: 'Complementarias',
+    items: ['React', 'Angular', '.NET Core'],
   },
 ];
 
-export const HIGHLIGHTS = [
+export const EDUCATION: EducationItem[] = [
   {
-    badge: 'Formación',
-    title: 'Tecsup Arequipa (2019 – 2022)',
-    description:
-      'Carrera de Diseño y Desarrollo de Software. Enfoque en arquitectura de software, bases de datos, servidores Linux/Windows y metodologías ágiles.',
+    badge: 'En curso',
+    title: 'Ingeniería de Sistemas',
+    description: 'UPC.',
   },
   {
-    badge: 'Logro Académico',
-    title: 'Ganador Beca PRONABEC (2020)',
-    description:
-      'Beneficiario de la Beca de Continuidad de Estudios otorgada por PRONABEC en reconocimiento al rendimiento académico.',
+    badge: '2019 – 2022',
+    title: 'Diseño y Desarrollo de Software',
+    description: 'Tecsup Arequipa. Egresado.',
+  },
+  {
+    badge: '2020',
+    title: 'Beca PRONABEC',
+    description: 'Beca de Continuidad de Estudios, durante la carrera en Tecsup.',
+  },
+  {
+    badge: 'Idioma',
+    title: 'Inglés',
+    description: 'Básico, en curso hacia B1.',
   },
 ];
 
 export const PROJECTS: ProjectItem[] = [
   {
-    title: 'Revente — Backend API',
+    title: 'Revente API',
     subtitle: 'Marketplace de Entradas · 2026',
     description:
-      'API backend contenerizada para un marketplace secundario de entradas, con login OTP + JWT, PostgreSQL y Flyway. Demo pública con Swagger, 27 tests (Testcontainers) y CI en GitHub Actions.',
-    tech: ['Java 17', 'Spring Boot', 'PostgreSQL', 'Docker', 'GitHub Actions'],
+      'Backend de un marketplace de entradas con Java 17, Spring Boot, PostgreSQL y Flyway. Login con códigos por correo y con Google, JWT y verificación en dos pasos (2FA). Tests con Testcontainers y CI en GitHub Actions.',
+    tech: ['Java 17', 'Spring Boot', 'PostgreSQL', 'Flyway', 'Testcontainers', 'GitHub Actions'],
     image: '/images/proyectos/revente.webp',
+    imageAlt: 'Documentación Swagger de Revente API con sus endpoints',
     status: 'Completado',
     repoUrl: 'https://github.com/ricardoretamozo/Revente',
     liveUrl: 'https://revente.richidev.cloud',
+  },
+  {
+    title: 'Tienda, punto de venta',
+    subtitle: 'Ventas e Inventario · 2025',
+    description:
+      'Sistema de ventas e inventario en uso en una bodega familiar, con Node.js (Express), React, PostgreSQL y Docker.',
+    tech: ['Node.js', 'Express', 'React', 'PostgreSQL', 'Docker'],
+    image: '/images/proyectos/tienda.webp',
+    imageAlt: 'Panel de Tienda con ventas totales, órdenes, stock bajo y productos más vendidos',
+    status: 'Producción',
+    isPrivate: true,
+    liveUrl: 'https://tienda.richidev.cloud',
   },
   {
     title: 'Sistema de Asistencia Bethel',
@@ -138,20 +160,21 @@ export const PROJECTS: ProjectItem[] = [
       'Sistema web ligero y rápido para el registro y control de asistencia en tiempo real, diseñado para despliegues simples y bajo consumo de recursos.',
     tech: ['Node.js', 'Express', 'SQLite', 'JavaScript'],
     image: '/images/proyectos/bethel.webp',
+    imageAlt: 'Panel de asistencia con los servicios del día y la lista de miembros',
     status: 'Producción',
     repoUrl: 'https://github.com/ricardoretamozo/SistemaAsistenciaBethel',
     liveUrl: 'https://asistencia.richidev.cloud',
   },
   {
-    title: 'Tienda — Punto de Venta',
-    subtitle: 'POS e Inventario · 2025',
+    title: 'ServiceDesk',
+    subtitle: 'Gestión de Soporte Técnico · 2022',
     description:
-      'Sistema de punto de venta e inventario en uso en una bodega familiar: ventas por unidad o por kg, pagos con Yape y Plin, anulaciones con historial, reportes y alertas de stock bajo. Desplegado con Docker.',
-    tech: ['React', 'Express', 'PostgreSQL', 'Tailwind CSS', 'Docker'],
-    image: '/images/proyectos/tienda.webp',
-    status: 'Producción',
+      'Sistema web para registro, asignación y seguimiento de tickets e incidencias técnicas en distintas sedes del Poder Judicial de Arequipa.',
+    tech: ['Spring Boot', 'React', 'PostgreSQL', 'Java'],
+    image: '/images/proyectos/servicedesk.webp',
+    imageAlt: 'Diagrama de ServiceDesk: frontend React, API Spring Boot, PostgreSQL y correo SMTP',
+    status: 'Completado',
     isPrivate: true,
-    liveUrl: 'https://tienda.richidev.cloud',
   },
   {
     title: 'ATrueque',
@@ -160,16 +183,7 @@ export const PROJECTS: ProjectItem[] = [
       'Backend de plataforma marketplace enfocada en el intercambio de artículos usados y economía circular, construido en Go y contenerizado con Docker.',
     tech: ['Go', 'Docker', 'REST API'],
     image: '/images/proyectos/atrueque.webp',
-    status: 'Completado',
-    isPrivate: true,
-  },
-  {
-    title: 'ServiceDesk — Poder Judicial',
-    subtitle: 'Gestión de Soporte Técnico · 2022',
-    description:
-      'Sistema web para registro, asignación y seguimiento de tickets e incidencias técnicas en distintas sedes del Poder Judicial de Arequipa.',
-    tech: ['Spring Boot', 'React', 'PostgreSQL', 'Java'],
-    image: '/images/proyectos/servicedesk.webp',
+    imageAlt: 'Diagrama de ATrueque: clientes web y móvil, API en Go, PostgreSQL y Redis',
     status: 'Completado',
     isPrivate: true,
   },

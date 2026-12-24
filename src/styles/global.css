@@ -13,6 +13,24 @@
   }
 }
 
+/* Foco visible para teclado en toda la web */
+:focus-visible {
+  outline: 2px solid var(--color-sky-600);
+  outline-offset: 2px;
+}
+.dark :focus-visible {
+  outline-color: var(--color-sky-400);
+}
+main:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 /* Estilos simples para el contenido de los posts del blog */
 .post {
   @apply space-y-4 leading-relaxed text-slate-700 dark:text-slate-300;
@@ -21,7 +39,7 @@
   @apply pt-4 text-xl font-semibold text-slate-900 dark:text-white;
 }
 .post a {
-  @apply text-sky-600 underline dark:text-sky-400;
+  @apply text-sky-700 underline dark:text-sky-400;
 }
 .post ul {
   @apply list-disc space-y-1 pl-6;

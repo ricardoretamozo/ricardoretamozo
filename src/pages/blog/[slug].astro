@@ -16,10 +16,10 @@ const { Content } = await render(post);
 
 <Layout title={`${post.data.title} | ${SITE.name}`} description={post.data.description}>
   <Navbar />
-  <main class="mx-auto w-full max-w-3xl flex-1 px-4 py-16 sm:px-6">
-    <a href="/blog/" class="text-sm font-semibold text-sky-600 hover:text-sky-500 dark:text-sky-400">← Blog</a>
+  <main id="contenido" tabindex="-1" class="mx-auto w-full max-w-3xl flex-1 px-4 py-16 sm:px-6">
+    <a href="/blog/" class="text-sm font-semibold text-sky-700 hover:text-sky-800 dark:text-sky-400 dark:hover:text-sky-300">← Blog</a>
     <article class="mt-6">
-      <time datetime={post.data.date.toISOString()} class="font-mono text-xs text-sky-600 dark:text-sky-400">
+      <time datetime={post.data.date.toISOString()} class="font-mono text-xs text-sky-700 dark:text-sky-400">
         {post.data.date.toLocaleDateString('es-PE', { dateStyle: 'long', timeZone: 'UTC' })} · {SITE.name}
       </time>
       <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">{post.data.title}</h1>
